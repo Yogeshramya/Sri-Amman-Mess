@@ -6,15 +6,7 @@ import {
   type BusinessConfig,
 } from '@/config/business';
 import type { Dictionary } from '@/lib/dictionary';
-import { resolveMediaUrl } from '@/lib/media';
-import {
-  buildTelHref,
-  getFormattedAddress,
-  hasAddress,
-  hasGoogleMapsUrl,
-  hasPhone,
-  pickLocale,
-} from '@/lib/utils';
+import { buildTelHref, getFormattedAddress, hasAddress, hasGoogleMapsUrl, hasPhone, pickLocale } from '@/lib/utils';
 import type { Locale } from '@/types';
 
 interface FooterProps {
@@ -52,13 +44,13 @@ export function Footer({
           {/* Brand */}
           <div className="space-y-4">
             <Link href={`/${locale}`} className="inline-flex items-center gap-3">
-              <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border border-gold/60 bg-cream">
+              <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-2xl bg-cream/95 p-1 shadow-sm">
                 <Image
-                  src={resolveMediaUrl(config.logoPath)}
+                  src="/logo.png"
                   alt={`${config.name.en} logo`}
                   fill
-                  sizes="48px"
-                  className="object-cover"
+                  sizes="56px"
+                  className="object-contain"
                 />
               </div>
               <div>

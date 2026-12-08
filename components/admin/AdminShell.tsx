@@ -62,13 +62,13 @@ export function AdminShell({
       {/* Sidebar Desktop */}
       <aside className="hidden w-64 shrink-0 flex-col border-r border-gold/25 bg-maroon-dark text-cream lg:flex">
         <div className="flex items-center gap-3 border-b border-gold/20 px-5 py-5">
-          <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-gold/60 bg-cream">
+          <div className="relative h-11 w-11 shrink-0">
             <Image
               src="/logo.png"
               alt="Sri Amman Mess logo"
               fill
-              sizes="40px"
-              className="object-cover"
+              sizes="44px"
+              className="object-contain"
             />
           </div>
           <div className="min-w-0">
@@ -137,13 +137,13 @@ export function AdminShell({
         {/* Mobile Header */}
         <header className="flex items-center justify-between border-b border-maroon/15 bg-maroon-dark px-4 py-3 text-cream lg:hidden">
           <Link href="/admin/dashboard" className="flex items-center gap-2.5">
-            <div className="relative h-9 w-9 overflow-hidden rounded-full border border-gold/60 bg-cream">
+            <div className="relative h-10 w-10 shrink-0">
               <Image
                 src="/logo.png"
                 alt="Sri Amman Mess logo"
                 fill
-                sizes="36px"
-                className="object-cover"
+                sizes="40px"
+                className="object-contain"
               />
             </div>
             <div>

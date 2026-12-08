@@ -11,7 +11,6 @@ import {
 } from '@/config/business';
 import { trackEvent } from '@/lib/analytics';
 import type { Dictionary } from '@/lib/dictionary';
-import { resolveMediaUrl } from '@/lib/media';
 import { cn, hasGoogleMapsUrl } from '@/lib/utils';
 import type { Locale } from '@/types';
 
@@ -58,14 +57,14 @@ export function Header({
           href={`/${locale}`}
           className="flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-maroon"
         >
-          <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full border border-gold/60 bg-cream shadow-sm sm:h-11 sm:w-11">
+          <div className="relative h-12 w-12 shrink-0 sm:h-14 sm:w-14">
             <Image
-              src={resolveMediaUrl(config.logoPath)}
+              src="/logo.png"
               alt={`${config.name.en} logo`}
               fill
-              sizes="44px"
+              sizes="56px"
               priority
-              className="object-cover"
+              className="object-contain"
             />
           </div>
           <div className="whitespace-nowrap leading-tight">

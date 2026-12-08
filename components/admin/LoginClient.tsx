@@ -65,13 +65,13 @@ export function LoginClient({
     <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-maroon-dark via-maroon to-maroon-dark px-4 py-12">
       <div className="w-full max-w-md rounded-3xl border border-gold/40 bg-white p-6 shadow-2xl sm:p-8">
         <div className="flex flex-col items-center text-center">
-          <div className="relative h-14 w-14 overflow-hidden rounded-full border-2 border-gold bg-cream shadow-sm">
+          <div className="relative h-16 w-16">
             <Image
               src="/logo.png"
               alt="Sri Amman Mess logo"
               fill
-              sizes="56px"
-              className="object-cover"
+              sizes="64px"
+              className="object-contain"
             />
           </div>
           <h1 className="mt-4 font-heading text-2xl font-bold text-ink">
