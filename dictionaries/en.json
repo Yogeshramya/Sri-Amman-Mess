@@ -1,0 +1,206 @@
+{
+  "nav": {
+    "home": "Home",
+    "breakfast": "Breakfast",
+    "vegMeals": "Veg Meals",
+    "nonVegMeals": "Non-Veg Meals",
+    "fishFry": "Signature Fish Fry",
+    "menu": "Menu",
+    "about": "About Us",
+    "contact": "Contact",
+    "gallery": "Gallery",
+    "getDirections": "Get Directions",
+    "call": "Call",
+    "directions": "Directions",
+    "whatsapp": "WhatsApp",
+    "privacyPolicy": "Privacy Policy",
+    "switchLanguage": "தமிழ்"
+  },
+  "announcement": "Traditional South Indian Breakfast & Delicious Veg and Non-Veg Lunch",
+  "hero": {
+    "badge": "Traditional Tamil Nadu Mess",
+    "heading": "Authentic South Indian Taste, Served with Tradition",
+    "description": "Enjoy delicious morning breakfast, traditional vegetarian meals, non-vegetarian meals and our signature fish fry at Sri Amman Mess.",
+    "primaryCta": "View Our Menu",
+    "secondaryCta": "Get Directions",
+    "callCta": "Call Now"
+  },
+  "categories": {
+    "eyebrow": "Our Offerings",
+    "heading": "Explore Traditional South Indian Food",
+    "subheading": "From comforting morning tiffin to hearty vegetarian and non-vegetarian afternoon meals.",
+    "exploreMenu": "Explore Menu"
+  },
+  "breakfastSection": {
+    "eyebrow": "Morning Tiffin",
+    "heading": "Start Your Morning with Traditional Breakfast",
+    "subheading": "Classic Tamil Nadu morning staples prepared with authentic traditional taste.",
+    "viewAll": "View Full Breakfast Page"
+  },
+  "lunchSection": {
+    "eyebrow": "Midday Meals",
+    "heading": "Traditional Lunch Specials",
+    "vegHeading": "Vegetarian Meals",
+    "vegSubheading": "Traditional South Indian veg meals served with authentic Tamil Nadu flavours.",
+    "vegExplore": "Explore Vegetarian Meals",
+    "nonVegHeading": "Non-Vegetarian Meals",
+    "nonVegSubheading": "Traditional South Indian non-veg meals paired with classic side dishes and our signature fish fry.",
+    "nonVegExplore": "Explore Non-Veg Meals",
+    "sideDishesNote": "Additional side dishes will be listed here once confirmed by the restaurant."
+  },
+  "fishFrySection": {
+    "eyebrow": "House Specialty",
+    "heading": "Our Signature Fish Fry",
+    "description": "Experience the delicious taste of traditional South Indian fish fry at Sri Amman Mess.",
+    "viewMenuCta": "View Fish Fry Menu",
+    "directionsCta": "Get Directions",
+    "callCta": "Call to Enquire"
+  },
+  "whyChoose": {
+    "eyebrow": "Why Visit Us",
+    "heading": "Why Choose Sri Amman Mess",
+    "items": [
+      {
+        "title": "Traditional South Indian Flavours",
+        "description": "Authentic Tamil Nadu culinary heritage crafted for memorable everyday meals."
+      },
+      {
+        "title": "Vegetarian & Non-Vegetarian Options",
+        "description": "Thoughtfully prepared menus catering to both vegetarian and non-vegetarian diners."
+      },
+      {
+        "title": "Morning Breakfast",
+        "description": "Start your morning with classic South Indian Idly, Dosa, and Pongal."
+      },
+      {
+        "title": "Traditional Lunch Meals",
+        "description": "Satisfying midday meals with traditional accompaniments."
+      },
+      {
+        "title": "Signature Fish Fry",
+        "description": "Our celebrated house specialty loved by guests visiting for lunch."
+      },
+      {
+        "title": "Convenient Restaurant Location",
+        "description": "Easy to find with direct Google Maps directions for your visit."
+      }
+    ]
+  },
+  "gallerySection": {
+    "eyebrow": "Visual Taste",
+    "heading": "Food & Restaurant Gallery",
+    "subheading": "A glimpse into our traditional breakfast, meals, signature fish fry, and dining space.",
+    "viewAll": "View Full Gallery",
+    "filters": {
+      "all": "All",
+      "breakfast": "Breakfast",
+      "meals": "Meals",
+      "fish-fry": "Fish Fry",
+      "side-dishes": "Side Dishes",
+      "restaurant": "Restaurant"
+    }
+  },
+  "reviewsSection": {
+    "eyebrow": "Guest Feedback",
+    "heading": "Customer Reviews",
+    "noReviewsMessage": "Visit our Google Reviews profile to read authentic experiences shared by guests or leave your own feedback.",
+    "readReviews": "Read Google Reviews",
+    "writeReview": "Write a Google Review",
+    "pendingProfile": "Google Reviews link will appear here once the restaurant's Google Business Profile URL is configured."
+  },
+  "locationSection": {
+    "eyebrow": "Visit Us",
+    "heading": "Location & Opening Hours",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "hoursLabel": "Working Hours",
+    "breakfastHoursLabel": "Breakfast Timings",
+    "lunchHoursLabel": "Lunch Timings",
+    "openNow": "Open Now",
+    "closedNow": "Closed Now",
+    "timezoneNote": "IST (Asia/Kolkata)",
+    "directionsBtn": "Get Directions",
+    "callBtn": "Call Now",
+    "whatsappBtn": "WhatsApp Enquiry",
+    "mapPlaceholder": "Interactive Google Map will appear here once the restaurant's Google Maps embed URL is configured.",
+    "detailsPending": "Official address and contact details are managed in the centralized business configuration."
+  },
+  "faqSection": {
+    "eyebrow": "Quick Answers",
+    "heading": "Frequently Asked Questions"
+  },
+  "finalCta": {
+    "heading": "Ready to Enjoy Authentic South Indian Food?",
+    "description": "Visit Sri Amman Mess for traditional morning breakfast, hearty vegetarian and non-vegetarian meals, and our signature fish fry.",
+    "visitBtn": "Visit Sri Amman Mess",
+    "directionsBtn": "Get Directions",
+    "menuBtn": "View Menu",
+    "callBtn": "Call Now"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "menuCategories": "Menu Categories",
+    "contactInfo": "Location & Contact",
+    "followUs": "Connect With Us",
+    "googleMapsLink": "View on Google Maps",
+    "developedBy": "Designed & Developed by",
+    "rightsReserved": "All rights reserved."
+  },
+  "common": {
+    "veg": "Veg",
+    "nonVeg": "Non-Veg",
+    "available": "Available",
+    "unavailable": "Currently Unavailable",
+    "featured": "Featured",
+    "signature": "Signature Dish",
+    "priceOnVisit": "Ask at restaurant",
+    "unavailableContact": "Contact detail not yet published",
+    "breadcrumbsHome": "Home"
+  },
+  "menuPage": {
+    "title": "Complete Food Menu",
+    "subtitle": "Explore our authentic South Indian breakfast, vegetarian meals, non-vegetarian meals, and signature fish fry.",
+    "searchPlaceholder": "Search dishes in English or Tamil...",
+    "printMenu": "Print Menu",
+    "downloadPdf": "Download Menu PDF",
+    "noResults": "No dishes match your search or selected category.",
+    "allCategories": "All",
+    "sideDishes": "Side Dishes",
+    "signatureSpecials": "Signature Specials",
+    "dineInNote": "Sri Amman Mess focuses on freshly served dine-in hospitality. Visit us directly for your meal."
+  },
+  "contactPage": {
+    "title": "Contact & Directions",
+    "subtitle": "Plan your visit to Sri Amman Mess for authentic South Indian breakfast and lunch.",
+    "formHeading": "Send a Quick WhatsApp Enquiry",
+    "formDescription": "Enter your details below to open a pre-filled enquiry directly in WhatsApp.",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your name",
+    "phoneLabel": "Your Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Ask about timings, group dining, or menu availability...",
+    "submitWhatsapp": "Send via WhatsApp",
+    "whatsappNotConfigured": "WhatsApp number is not yet configured. Once set in business config, this form redirects directly to WhatsApp."
+  },
+  "aboutPage": {
+    "title": "About Sri Amman Mess",
+    "subtitle": "Traditional South Indian hospitality, vegetarian & non-vegetarian meals, and our signature fish fry.",
+    "identityHeading": "Traditional South Indian Food Identity",
+    "identityBody": "Sri Amman Mess is dedicated to serving authentic Tamil Nadu cuisine rooted in traditional mess hospitality. Whether you visit for a comforting morning breakfast or a satisfying midday meal, every plate reflects classic South Indian taste.",
+    "offeringsHeading": "What We Serve",
+    "offeringsBody": "From morning favourites like Idly, Dosa, and Pongal to wholesome Vegetarian Meals, flavourful Non-Vegetarian Meals, and our signature Fish Fry, our kitchen welcomes families, working professionals, and food lovers.",
+    "visitHeading": "Visit Sri Amman Mess"
+  },
+  "privacyPage": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Effective Policy",
+    "intro": "Sri Amman Mess respects your privacy. This website is an informational local restaurant guide designed to help visitors view our menu, check timings, and find directions to our restaurant.",
+    "analyticsHeading": "Analytics & Cookies",
+    "analyticsBody": "When Google Analytics 4 is enabled, we record anonymous page view and button interaction events (such as clicking directions, call, WhatsApp, or switching language) to improve website usefulness. No phone numbers, personal enquiry messages, or personally identifiable information are transmitted in analytics events.",
+    "whatsappHeading": "WhatsApp Enquiries",
+    "whatsappBody": "If you use the optional WhatsApp enquiry form on our Contact page, your entered name, phone number, and message are formatted directly in your browser into a WhatsApp link. We do not store enquiry form submissions on a backend server.",
+    "contactHeading": "Questions",
+    "contactBody": "For any questions regarding this privacy policy, please reach out directly to Sri Amman Mess via our Contact page."
+  }
+}

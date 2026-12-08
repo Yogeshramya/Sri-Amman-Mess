@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFF8E7;
+    color: #211A15;
+  }
+
+  body {
+    background-color: #FFF8E7;
+    color: #211A15;
+    font-feature-settings: "kern" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: #8B1E24;
+    color: #FFF8E7;
+  }
+}
+
+/* Subtle traditional banana leaf vein pattern */
+.bg-banana-leaf-subtle {
+  background-image: radial-gradient(
+      circle at 20% 20%,
+      rgba(36, 92, 54, 0.06) 0%,
+      transparent 48%
+    ),
+    repeating-linear-gradient(
+      115deg,
+      rgba(36, 92, 54, 0.025) 0px,
+      rgba(36, 92, 54, 0.025) 1px,
+      transparent 1px,
+      transparent 28px
+    );
+}
+
+/* Subtle traditional kolam dot-grid texture */
+.bg-kolam-dots {
+  background-image: radial-gradient(rgba(212, 166, 74, 0.22) 1.25px, transparent 1.25px);
+  background-size: 22px 22px;
+}
+
+@media print {
+  header,
+  footer,
+  nav[aria-label="Mobile quick actions"],
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
